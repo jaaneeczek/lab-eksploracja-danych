@@ -2,24 +2,20 @@ Lab 8
 
 Jan Domański
 
-Dokument SRS
-
-Finalny dokument jest w pliku lab-08/srs.md. Opisuje mój projekt z Lab 5–7: system, który na podstawie wyników badań chemicznych czerwonego wina przewiduje, czy wino będzie dobrze ocenione (zbiór Red Wine Quality z Kaggle, regresja logistyczna z rejestru MLflow).
+SRS
 
 Dokument ma pięć sekcji: cel dokumentu, opis ogólny systemu, wymagania funkcjonalne (9 wymagań, WF-01 do WF-09), wymagania niefunkcjonalne (8 wymagań, WNF-01 do WNF-08, w tym wydajność, bezpieczeństwo, dostępność, skalowalność i jakość modelu) oraz wymagania środowiska analitycznego z wersjami bibliotek z pip freeze.
 
 
 Uwagi z recenzji koleżeńskiej
 
-Recenzent: [IMIĘ I NAZWISKO]
+Recenzent: Szymon Gwiazda 
 
 | Nr | Uwaga recenzenta | Co zmieniłem i dlaczego |
 |---|---|---|
 | 1 | Do WNF-02: w jednym zdaniu są dwa wymagania, prywatne repozytorium i logowanie z weryfikacją dwuetapową. Nie da się ich sprawdzić osobno. | Rozdzieliłem je. WNF-02 mówi teraz tylko o prywatnym repozytorium dostępnym dla członków zespołu, a logowanie z 2FA przeniosłem do nowego wymagania WNF-08. Zgodnie z zasadą, że jedno wymaganie opisuje jedną cechę. |
 | 2 | Do WNF-01: czas poniżej 5 s nie mówi, na jakim sprzęcie. Na słabym komputerze i w Colab wynik może być inny, więc nie wiadomo, kiedy wymaganie jest spełnione. | Dopisałem, że czas dotyczy standardowej sesji Google Colab (CPU, bez GPU), bo w tym środowisku robiłem cały projekt i to samo środowisko jest opisane w sekcji 5. |
-
-Po poprawkach zmieniłem wersję dokumentu z 1.0 na 1.1. Każdą poprawkę zatwierdziłem osobnym commitem z opisem, więc w historii repozytorium widać, co zmieniła recenzja.
-
+ 
 
 Zadanie 1 - kryteria akceptacji
 
